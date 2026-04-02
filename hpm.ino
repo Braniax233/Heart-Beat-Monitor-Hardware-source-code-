@@ -6,13 +6,13 @@
 
 // WiFi Credentials
 #define WIFI_SSID "Braniax"
-#define WIFI_PASSWORD "aaaaaaaa"
+#define WIFI_PASSWORD "********"
 
 // Firebase Credentials
-#define FIREBASE_HOST "vitalwatch123-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "AIzaSyDHbSqJ0CPPGget2JsRZxXwCDY_A7uwC5E"
-#define USER_EMAIL "braniax123@gmail.com"
-#define USER_PASSWORD "aaaaaaaa"
+#define FIREBASE_HOST "You can put your credential here if you fork the repo"
+#define FIREBASE_AUTH "same here"
+#define USER_EMAIL "email here"
+#define USER_PASSWORD "*******"
 
 // Firebase object
 FirebaseData fbdo;
